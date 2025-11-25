@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "d:\\CodeYou\\August_2025\\student_Grade_Calculate\\GradeCalculate\\GradeCalculate.csproj": {}
+    "D:\\CodeYou\\August_2025\\student_Grade_Calculate\\GradeCalculate\\GradeCalculate.csproj": {}
   },
   "projects": {
-    "d:\\CodeYou\\August_2025\\student_Grade_Calculate\\GradeCalculate\\GradeCalculate.csproj": {
+    "D:\\CodeYou\\August_2025\\student_Grade_Calculate\\GradeCalculate\\GradeCalculate.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "d:\\CodeYou\\August_2025\\student_Grade_Calculate\\GradeCalculate\\GradeCalculate.csproj",
+        "projectUniqueName": "D:\\CodeYou\\August_2025\\student_Grade_Calculate\\GradeCalculate\\GradeCalculate.csproj",
         "projectName": "GradeCalculate",
-        "projectPath": "d:\\CodeYou\\August_2025\\student_Grade_Calculate\\GradeCalculate\\GradeCalculate.csproj",
+        "projectPath": "D:\\CodeYou\\August_2025\\student_Grade_Calculate\\GradeCalculate\\GradeCalculate.csproj",
         "packagesPath": "C:\\Users\\glodi\\.nuget\\packages\\",
-        "outputPath": "d:\\CodeYou\\August_2025\\student_Grade_Calculate\\GradeCalculate\\obj\\",
+        "outputPath": "D:\\CodeYou\\August_2025\\student_Grade_Calculate\\GradeCalculate\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
