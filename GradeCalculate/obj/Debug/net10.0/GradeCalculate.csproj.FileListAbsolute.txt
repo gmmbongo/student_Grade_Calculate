@@ -1,0 +1,14 @@
+d:\CodeYou\August_2025\student_Grade_Calculate\GradeCalculate\bin\Debug\net10.0\GradeCalculate.exe
+d:\CodeYou\August_2025\student_Grade_Calculate\GradeCalculate\bin\Debug\net10.0\GradeCalculate.deps.json
+d:\CodeYou\August_2025\student_Grade_Calculate\GradeCalculate\bin\Debug\net10.0\GradeCalculate.runtimeconfig.json
+d:\CodeYou\August_2025\student_Grade_Calculate\GradeCalculate\bin\Debug\net10.0\GradeCalculate.dll
+d:\CodeYou\August_2025\student_Grade_Calculate\GradeCalculate\bin\Debug\net10.0\GradeCalculate.pdb
+d:\CodeYou\August_2025\student_Grade_Calculate\GradeCalculate\obj\Debug\net10.0\GradeCalculate.GeneratedMSBuildEditorConfig.editorconfig
+d:\CodeYou\August_2025\student_Grade_Calculate\GradeCalculate\obj\Debug\net10.0\GradeCalculate.AssemblyInfoInputs.cache
+d:\CodeYou\August_2025\student_Grade_Calculate\GradeCalculate\obj\Debug\net10.0\GradeCalculate.AssemblyInfo.cs
+d:\CodeYou\August_2025\student_Grade_Calculate\GradeCalculate\obj\Debug\net10.0\GradeCalculate.csproj.CoreCompileInputs.cache
+d:\CodeYou\August_2025\student_Grade_Calculate\GradeCalculate\obj\Debug\net10.0\GradeCalculate.dll
+d:\CodeYou\August_2025\student_Grade_Calculate\GradeCalculate\obj\Debug\net10.0\refint\GradeCalculate.dll
+d:\CodeYou\August_2025\student_Grade_Calculate\GradeCalculate\obj\Debug\net10.0\GradeCalculate.pdb
+d:\CodeYou\August_2025\student_Grade_Calculate\GradeCalculate\obj\Debug\net10.0\GradeCalculate.genruntimeconfig.cache
+d:\CodeYou\August_2025\student_Grade_Calculate\GradeCalculate\obj\Debug\net10.0\ref\GradeCalculate.dll
